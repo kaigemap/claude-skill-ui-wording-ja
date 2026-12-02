@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const UI_EXT = new Set(['.html', '.htm', '.js', '.mjs', '.jsx', '.ts', '.tsx', '.vue', '.svelte', '.json']);
 // 表の左の列の語を含んでいても使ってよい語。検査の前に取り除く
-const ALLOWED = ['元に戻す', '取り消す', 'やり直す', '読み込み', '切り替え'];
+const ALLOWED = ['元に戻す', '取り消す', 'やり直す', '読み込み', '切り替え', '作り直す', 'に戻す'];
 // 出どころ・行き先を「から」「へ」で示す句（資料から選ぶ・出力管理へ送る）。末尾が表の動詞ならその文字列は通す
 const SOURCE_PHRASE = /(から|へ)[\p{Script=Han}\p{Script=Hiragana}]{1,4}$/u;
 
